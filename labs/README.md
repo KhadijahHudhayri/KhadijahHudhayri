@@ -36,4 +36,14 @@
 
 *Selected completed academic exercises. Public-facing summaries; original coursework, student identifiers, third-party materials and certificates are omitted.*
 
+## 04 / Lab reports
+
+- [Network Traffic Analysis — PDF](Evidence/01-Network-Traffic-Analysis.pdf)
+- [HTTP Host Header Security — PDF](Evidence/02-HTTP-Host-Header-Security.pdf)
+- [Insecure Deserialization Analysis — PDF](Evidence/03-Insecure-Deserialization-Analysis.pdf)
+- [Race Condition and Privilege Security — PDF](Evidence/04-Race-Condition-and-Privilege-Security.pdf)
+- [Software Fuzzing — PDF](Evidence/05-Software-Fuzzing.pdf)
+- [Memory Safety and Return to libc — PDF](Evidence/06-Memory-Safety-and-Return-to-libc.pdf)
+- [Message Integrity with HMAC — PDF](Evidence/07-Message-Integrity-with-HMAC.pdf)
+
 [Back to profile](https://github.com/KhadijahHudhayri)

@@ -24,3 +24,7 @@ Tools explored through academic research, training, technical teaching and hands
 <div align="center">
   <img src="assets/workflow.gif" alt="Research, Assess, Detect, Defend" width="920">
 </div>
+
+<div align="center">
+  <a href="labs/README.md"><img alt="Explore Cybersecurity Labs" src="https://img.shields.io/badge/Explore-Cybersecurity_Labs-6556b8?style=for-the-badge"></a>
+</div>
